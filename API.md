@@ -4,6 +4,8 @@
 
 ### RemoteParameters <a name="RemoteParameters" id="@gemeentenijmegen/cross-region-parameters.RemoteParameters"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 Represents the RemoteParameters of the remote CDK stack.
 
 #### Initializers <a name="Initializers" id="@gemeentenijmegen/cross-region-parameters.RemoteParameters.Initializer"></a>
